@@ -1,0 +1,4 @@
+Model,Accuracy,Recall,Test ROC-AUC,Accuracy (dedup),Recall (dedup),Test ROC-AUC (dedup)
+Logistic Regression,0.822,0.791,0.878,0.798,0.865,0.886
+Random Forest,0.916,0.721,0.934,0.838,0.541,0.87
+XGBoost,0.912,0.767,0.932,0.857,0.568,0.871

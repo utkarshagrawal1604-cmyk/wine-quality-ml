@@ -1,0 +1,4 @@
+Model,CV ROC-AUC,CV std,Accuracy,Precision,Recall,F1,Test ROC-AUC
+Logistic Regression,0.855,0.033,0.798,0.39,0.865,0.538,0.886
+Random Forest,0.869,0.028,0.838,0.426,0.541,0.476,0.87
+XGBoost,0.857,0.033,0.857,0.477,0.568,0.519,0.871
